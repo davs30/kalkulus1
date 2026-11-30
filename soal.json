@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "topik": "Limit & Kontinuitas",
+    "pertanyaan": "Jika $\\lim_{x \\to 2} f(x) = 5$, apakah pasti $f(2) = 5$? Jelaskan alasannya secara konseptual.",
+    "petunjuk": "Bedakan antara perilaku fungsi di sekitar titik $x = 2$ dengan nilai fungsi tepat di titik $x = 2$.",
+    "pembahasan": "Tidak pasti. Nilai limit hanya bergantung pada nilai $f(x)$ saat $x$ sangat dekat dengan $2$ (baik dari kiri maupun kanan), bukan pada $x = 2$ itu sendiri. Titik $x = 2$ bisa saja tidak terdefinisi (berlubang) atau memiliki nilai berbeda. $f(2) = 5$ hanya dijamin jika diketahui $f$ kontinu di $x = 2$."
+  },
+  {
+    "id": 2,
+    "topik": "Definisi Turunan",
+    "pertanyaan": "Tanpa menggunakan aturan L'Hopital, tentukan arti geometris dan nilai dari $\\lim_{h \\to 0} \\frac{\\sin(\\frac{\\pi}{6} + h) - \\frac{1}{2}}{h}$.",
+    "petunjuk": "Cocokkan bentuk limit tersebut dengan definisi turunan $f'(a) = \\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$.",
+    "pembahasan": "Perhatikan bahwa $\\sin(\\frac{\\pi}{6}) = \\frac{1}{2}$. Limit tersebut adalah definisi turunan fungsi $f(x) = \\sin(x)$ di titik $a = \\frac{\\pi}{6}$, yang secara geometris merupakan kemiringan garis singgung kurva $y = \\sin(x)$ di $x = \\frac{\\pi}{6}$. Karena $f'(x) = \\cos(x)$, nilainya adalah $\\cos(\\frac{\\pi}{6}) = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "id": 3,
+    "topik": "Diferensiabilitas vs Kontinuitas",
+    "pertanyaan": "Berikan satu contoh fungsi yang kontinu di $x = 0$, tetapi tidak terdiferensialkan di $x = 0$, lalu jelaskan penyebabnya.",
+    "petunjuk": "Pikirkan grafik yang tidak terputus, tetapi memiliki sudut tajam atau garis singgung vertikal.",
+    "pembahasan": "Contoh klasik: $f(x) = |x|$. Fungsi ini kontinu di $x = 0$ karena $\\lim_{x \\to 0} |x| = 0 = f(0)$. Namun, turunan dari kiri adalah $-1$ sedangkan turunan dari kanan adalah $+1$. Karena limit kiri dan kanan dari hasil bagi selisih berbeda, $f'(0)$ tidak ada. Contoh lain: $f(x) = x^{1/3}$ yang memiliki garis singgung vertikal di $x = 0$."
+  },
+  {
+    "id": 4,
+    "topik": "Teorema Nilai Antara (IVT)",
+    "pertanyaan": "Mengapa Teorema Nilai Antara tidak dapat langsung digunakan pada $f(x) = \\frac{1}{x}$ di interval $[-1, 1]$ untuk menyimpulkan adanya akar $f(c) = 0$ meskipun $f(-1) = -1 < 0$ dan $f(1) = 1 > 0$?",
+    "petunjuk": "Periksa syarat wajib hipotesis Teorema Nilai Antara pada interval tertutup $[a, b]$.",
+    "pembahasan": "Syarat mutlak IVT adalah fungsi wajib kontinu di seluruh interval tertutup $[-1, 1]$. Fungsi $f(x) = \\frac{1}{x}$ memiliki diskontinuitas tak hingga di $x = 0$, sehingga teorema tidak berlaku dan grafik dapat melompat dari negatif ke positif tanpa memotong sumbu-$x$."
+  },
+  {
+    "id": 5,
+    "topik": "Teorema Nilai Rata-Rata (MVT)",
+    "pertanyaan": "Sebuah mobil menempuh jarak $120\\text{ km}$ dalam waktu tepat $2\\text{ jam}$. Dengan Teorema Nilai Rata-Rata, simpulan pasti apa yang dapat dibuat mengenai speedometer mobil tersebut?",
+    "petunjuk": "Hubungkan kecepatan rata-rata dengan kecepatan sesaat sebagai turunan fungsi posisi $s(t)$.",
+    "pembahasan": "Misalkan $s(t)$ adalah fungsi posisi yang kontinu dan terdiferensialkan. Kecepatan rata-ratanya adalah $\\frac{s(2) - s(0)}{2 - 0} = \\frac{120}{2} = 60\\text{ km/jam}$. Menurut MVT, pasti ada minimal satu momen $c \\in (0, 2)$ di mana kecepatan sesaat $s'(c)$ tepat sama dengan $60\\text{ km/jam}$."
+  },
+  {
+    "id": 6,
+    "topik": "Titik Kritis & Ekstrem Lokal",
+    "pertanyaan": "Jika $f'(c) = 0$, apakah $x = c$ pasti merupakan titik maksimum lokal atau minimum lokal? Buktikan dengan contoh penyangkal.",
+    "petunjuk": "Uji fungsi polinomial pangkat ganjil sederhana di sekitar $x = 0$.",
+    "pembahasan": "Tidak pasti. Contoh penyangkal: $f(x) = x^3$. Turunannya adalah $f'(x) = 3x^2$, sehingga $f'(0) = 0$. Namun, untuk $x < 0$ maupun $x > 0$, nilai $f'(x) > 0$ (fungsi terus naik). Jadi $x = 0$ adalah titik belok horizontal, bukan ekstrem lokal."
+  },
+  {
+    "id": 7,
+    "topik": "Aturan Rantai",
+    "pertanyaan": "Mengapa turunan dari $f(x) = \\sin(x^2)$ bukan $\\cos(x^2)$, melainkan $2x\\cos(x^2)$? Jelaskan dari sudut pandang laju perubahan.",
+    "petunjuk": "Tulis $y = \\sin(u)$ dengan $u = x^2$, lalu lihat bagaimana perubahan kecil $\\Delta x$ memengaruhi $u$ terlebih dahulu.",
+    "pembahasan": "Perubahan kecil pada $x$ mengubah $u = x^2$ sebesar faktor $\\frac{du}{dx} = 2x$. Perubahan pada $u$ tersebut kemudian mengubah $\\sin(u)$ sebesar faktor $\\frac{dy}{du} = \\cos(u)$. Laju perubahan total $y$ terhadap $x$ adalah perkalian berantai kedua faktor tersebut: $\\frac{dy}{dx} = \\frac{dy}{du} \\cdot \\frac{du}{dx} = \\cos(x^2) \\cdot 2x$."
+  },
+  {
+    "id": 8,
+    "topik": "Laju Terkait (Related Rates)",
+    "pertanyaan": "Volume bola adalah $V = \\frac{4}{3}\\pi r^3$. Jika jari-jari bola membesar dengan laju konstan $\\frac{dr}{dt} = 2\\text{ cm/detik}$, apakah laju pertambahan volume $\\frac{dV}{dt}$ juga konstan?",
+    "petunjuk": "Turunkan kedua ruas persamaan volume terhadap waktu $t$, lalu perhatikan variabel yang tersisa.",
+    "pembahasan": "Tidak konstan. Dengan turunan implisit terhadap $t$, didapat $\\frac{dV}{dt} = 4\\pi r^2 \\frac{dr}{dt} = 8\\pi r^2$. Karena masih bergantung pada $r^2$, semakin besar bola tersebut, semakin cepat volume bertambah meski jari-jarinya tumbuh konstan."
+  },
+  {
+    "id": 9,
+    "topik": "Kecekungan & Uji Turunan Kedua",
+    "pertanyaan": "Jika $f'(c) = 0$ dan $f''(c) = 0$, apa kesimpulan dari Uji Turunan Kedua mengenai titik $x = c$?",
+    "petunjuk": "Bandingkan perilaku $f(x) = x^4$, $g(x) = -x^4$, dan $h(x) = x^3$ di titik $x = 0$.",
+    "pembahasan": "Uji Turunan Kedua gagal memberikan kesimpulan (inkonklusif). Pada $x = 0$, $x^4$ punya minimum lokal, $-x^4$ punya maksimum lokal, dan $x^3$ bukan keduanya, padahal ketiganya memenuhi $f'(0) = 0$ dan $f''(0) = 0$. Gunakan Uji Turunan Pertama untuk memastikannya."
+  },
+  {
+    "id": 10,
+    "topik": "Optimasi",
+    "pertanyaan": "Mengapa dalam masalah optimasi pada interval tertutup $[a, b]$, kita wajib memeriksa nilai fungsi di titik ujung $a$ dan $b$ selain di titik kritis?",
+    "petunjuk": "Ingat Teorema Nilai Ekstrem (Extreme Value Theorem) untuk fungsi monoton murni seperti $f(x) = 2x + 1$ pada $[0, 5]$.",
+    "pembahasan": "Titik kritis hanya menangkap puncak/lembah di bagian dalam interval terbuka $(a, b)$. Nilai maksimum atau minimum global bisa saja terjadi tepat di batas interval $a$ atau $b$, misalnya saat fungsi selalu naik atau selalu turun sepanjang interval."
+  }
+]

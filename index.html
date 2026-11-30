@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Kalkulus 1">
+  <meta name="theme-color" content="#0f172a">
+  <title>Latihan Harian Kalkulus 1</title>
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- KaTeX CSS & JS via CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <h1>Kalkulus 1 — 5 Soal Harian</h1>
+        <p id="tanggal-hari-ini" class="subtitle"></p>
+      </div>
+      <div class="progress-box">
+        <span id="progress-text">0 / 5 Selesai</span>
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-container" class="container">
+    <p class="loading-msg">Memuat bank soal...</p>
+  </main>
+
+  <footer class="footer">
+    <div class="stats-bar" id="stats-bar">
+      Total Bank Soal: 0 | Paham: 0 | Ragu: 0 | Lupa: 0
+    </div>
+    <div class="backup-controls">
+      <button id="btn-export" class="btn-secondary" type="button">Ekspor Progres (JSON)</button>
+      <label class="btn-secondary file-label">
+        Impor Progres (JSON)
+        <input id="input-import" type="file" accept=".json" hidden>
+      </label>
+    </div>
+  </footer>
+</body>
+</html>
